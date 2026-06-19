@@ -20,4 +20,6 @@ Tech stack:
 
 Note:
 This is the frontend-only demo version.
-A separate repository contains the full PHP + MySQL backend implementation.
+A separate repository contains the full PHP + MySQL backend implementation:
+
+https://github.com/JessevanStaalduine/BE_books_library
