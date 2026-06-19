@@ -1,0 +1,56 @@
+<!doctype html>
+
+<html>
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Account</title>
+  </head>
+
+  <body>
+    <h2>Account</h2>
+
+    <p class="empty-state" id="accountMessage"></p>
+
+    <form id="accountForm">
+      <label> Huidig wachtwoord: </label>
+
+      <input type="password" name="current_password" required />
+
+      <label> Nieuw wachtwoord: </label>
+
+      <input type="password" name="new_password" required />
+
+      <label> Herhaal nieuw wachtwoord: </label>
+
+      <input type="password" name="confirm_password" required />
+
+      <div class="form-actions">
+        <a class="btn-link" href="dashboard.html"> ← Terug </a>
+
+        <button
+          class="special_button acc_button glow-border glow-strong"
+          type="submit"
+        >
+          Wachtwoord wijzigen
+        </button>
+      </div>
+    </form>
+
+    <script src="demo-books.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

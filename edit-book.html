@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Boek bewerken</title>
+  </head>
+
+  <body>
+    <h2>Boek bewerken</h2>
+
+    <p class="empty-state" id="editMessage"></p>
+
+    <form id="editForm">
+      <input type="hidden" id="bookId" />
+
+      <label>Titel:</label>
+
+      <input type="text" id="title" />
+
+      <label>Auteur:</label>
+
+      <input type="text" id="author" />
+
+      <label>Datum gelezen:</label>
+
+      <input type="date" id="readDate" />
+
+      <label>Notities:</label>
+
+      <textarea id="notes"></textarea>
+
+      <div class="form-actions">
+        <a class="btn-link edit_back_link" href="dashboard.html"> ← Terug </a>
+
+        <button
+          class="special_button eb_button glow-border glow-strong"
+          type="submit"
+        >
+          Opslaan
+        </button>
+
+        <a class="btn-link delete_link" href="#"> Verwijderen </a>
+      </div>
+    </form>
+
+    <script src="demo-books.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

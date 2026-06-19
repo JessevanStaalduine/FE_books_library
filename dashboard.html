@@ -1,0 +1,65 @@
+<!doctype html>
+
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Dashboard</title>
+  </head>
+
+  <body>
+    <div class="user-menu">
+      <button class="user-menu-btn glow-border glow-soft glow-round">
+        <i class="fa-solid fa-user"></i>
+      </button>
+
+      <div class="dropdown">
+        <a href="account.html">Account</a>
+        <a href="login.html">Uitloggen</a>
+      </div>
+    </div>
+
+    <h2>Mijn Boeken</h2>
+
+    <form class="db_form">
+      <input type="text" name="search" placeholder="Zoek op titel of auteur" />
+
+      <button
+        class="special_button db_button glow-border glow-strong"
+        type="submit"
+      >
+        Zoeken
+      </button>
+    </form>
+
+    <a class="btn-link add_link" href="add-book.html">
+      * Nieuw boek toevoegen
+    </a>
+
+    <div class="books-grid" id="booksGrid"></div>
+
+    <p class="empty-state" id="emptyState" style="display: none">
+      Nog geen boeken toegevoegd.
+    </p>
+
+    <script src="demo-books.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
